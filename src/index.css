@@ -1,20 +1,49 @@
 :root {
-  font-family: "Segoe UI", Tahoma, sans-serif;
-  color: #29272b;
-  background: #f5f1eb;
+  /* Main colors */
+  --color-bg: #211a20;
+  --color-surface: #30232b;
+  --color-text: #f4e9ed;
+  --color-primary: #713f50;
+  --color-muted: #b9a5ae;
+  --color-accent: #d58a9b;
+  --color-soft: #49313f;
+  --color-border: #513744;
+  --color-warm: #c69a72;
 
-  font-synthesis: none;
-  text-rendering: optimizeLegibility;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+  /* Gradients */
+  --gradient-primary: linear-gradient(
+    110deg,
+    #713f50 0%,
+    #a65370 55%,
+    #c69a72 100%
+  );
 
-  --color-bg: #f5f1eb;
-  --color-surface: #fffdf9;
-  --color-text: #29272b;
-  --color-muted: #77717a;
-  --color-accent: #8c789f;
-  --color-border: #e7ded4;
-  --color-warm: #a68b75;
+  --gradient-surface: linear-gradient(135deg, #30232b, #49313f);
+
+  --gradient-background: radial-gradient(
+    ellipse at 80% 10%,
+    rgba(113, 63, 80, 0.35),
+    transparent 45%
+  );
+
+  /* Typography */
+  --font-primary: "Segoe UI", Tahoma, sans-serif;
+
+  /* Layout */
+  --container-width: 1200px;
+
+  /* Shadows */
+  --shadow-sm: 0 4px 16px rgba(0, 0, 0, 0.2);
+  --shadow-md: 0 10px 30px rgba(0, 0, 0, 0.3);
+
+  /* Transitions */
+  --transition-fast: 0.2s ease;
+  --transition-normal: 0.3s ease;
+
+  /* Border radius */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 22px;
 }
 
 * {
@@ -29,6 +58,10 @@ body {
   margin: 0;
   min-width: 320px;
   min-height: 100vh;
+  background-color: var(--color-bg);
+  background-image: var(--gradient-background);
+  color: var(--color-text);
+  font-family: var(--font-primary);
 }
 
 button,
