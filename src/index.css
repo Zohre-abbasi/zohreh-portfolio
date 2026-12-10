@@ -1,3 +1,19 @@
+@font-face {
+  font-family: "Estedad";
+  src: url("./assets/fonts/Estedad-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Inter";
+  src: url("./assets/fonts/Inter-VariableFont_opsz,wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
 :root {
   /* Main colors */
   --color-bg: #211a20;
@@ -27,7 +43,8 @@
   );
 
   /* Typography */
-  --font-primary: "Segoe UI", Tahoma, sans-serif;
+  --font-persian: "Estedad", sans-serif;
+  --font-english: "Inter", sans-serif;
 
   /* Layout */
   --container-width: 1200px;
@@ -61,7 +78,10 @@ body {
   background-color: var(--color-bg);
   background-image: var(--gradient-background);
   color: var(--color-text);
-  font-family: var(--font-primary);
+  font-family: var(--font-persian);
+}
+html.english body {
+  font-family: var(--font-english);
 }
 
 button,
@@ -85,4 +105,9 @@ img {
 
 #root {
   min-height: 100vh;
+}
+.page-container {
+  width: 94%;
+  max-width: var(--container-width);
+  margin-inline: auto;
 }

@@ -179,7 +179,7 @@
   outline-offset: 4px;
 }
 
-@media (max-width: 1000px) and (min-width: 721px) {
+@media (max-width: 1000px) and (min-width: 769px) {
   .nav {
     gap: 22px;
   }
@@ -189,7 +189,7 @@
   }
 }
 
-@media (max-width: 720px) {
+@media (max-width: 768px) {
   .container {
     flex-wrap: wrap;
   }
