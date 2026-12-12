@@ -9,8 +9,6 @@
   overflow: hidden;
 }
 
-/* Introduction */
-
 .content {
   flex: 1;
   max-width: 590px;
@@ -183,16 +181,6 @@
   border-radius: 25px 0 0 0;
 }
 
-.frameNumber {
-  position: absolute;
-  bottom: 25px;
-  right: -25px;
-  color: var(--color-warm);
-  font-family: var(--font-english);
-  font-size: 13px;
-  letter-spacing: 3px;
-}
-
 .glow {
   position: absolute;
   width: 75%;
@@ -202,8 +190,6 @@
   border-radius: 50%;
   z-index: 0;
 }
-
-/* Animations */
 
 @keyframes fadeUp {
   from {
@@ -238,8 +224,6 @@
   }
 }
 
-/* English direction */
-
 :global(html.english) .content {
   direction: ltr;
   text-align: left;
@@ -249,14 +233,12 @@
   letter-spacing: 2px;
 }
 
-/* Responsive */
-
 @media (max-width: 768px) {
   .hero {
     min-height: auto;
     flex-direction: column;
     gap: 55px;
-    padding: 55px 0 70px;
+    padding: 55px 0 50px;
   }
   .frameNumber {
     right: 0;

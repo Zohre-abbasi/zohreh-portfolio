@@ -17,7 +17,6 @@ function Hero({ language }) {
           </div>
 
           <span className={styles.frameDecoration} />
-          <span className={styles.frameNumber}>01</span>
         </div>
 
         <div className={styles.glow} />
