@@ -1,4 +1,4 @@
-import profileImage from "../../assets/images/profile.png";
+import profileImage from "../../assets/images/profile.webp";
 import styles from "./Hero.module.css";
 
 function Hero({ language }) {

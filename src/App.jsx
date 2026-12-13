@@ -3,6 +3,7 @@ import Header from "./components/Header/Header";
 import Hero from "./components/Hero/Hero";
 import About from "./components/About/About";
 import Skills from "./components/Skills/Skills";
+import Certificates from "./components/Certificates/Certificates";
 
 function App() {
   const [language, setLanguage] = useState("fa");
@@ -22,6 +23,7 @@ function App() {
         <Hero language={language} />
         <About language={language} />
         <Skills language={language} />
+        <Certificates language={language} />
       </main>
     </>
   );
