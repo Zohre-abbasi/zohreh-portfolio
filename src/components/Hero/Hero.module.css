@@ -1,5 +1,8 @@
 .hero {
+  /* width: min(1120px, calc(100% - 48px)); */
+  width: min(1120px, calc(100% - var(--page-gutter) * 2));
   min-height: calc(100vh - 100px);
+  margin-inline: auto;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -27,12 +30,20 @@
   font-weight: 600;
 }
 
-.name {
+/* .name {
   font-size: clamp(34px, 4vw, 55px);
   font-weight: 800;
   line-height: 1.6;
   margin: 0 0 12px;
   color: var(--color-text);
+} */
+.name {
+  font-size: clamp(22px, 3.8vw, 48px);
+  font-weight: 800;
+  line-height: 1.6;
+  margin: 0 0 12px;
+  color: var(--color-text);
+  white-space: nowrap;
 }
 
 .name span {
@@ -130,7 +141,8 @@
   min-width: 0;
   display: flex;
   align-items: center;
-  justify-content: center;
+  /* justify-content: center; */
+  justify-content: flex-start;
   position: relative;
   order: 1;
   animation: fadeIn 1.2s ease both;
@@ -176,8 +188,10 @@
   height: 75px;
   border-top: 2px solid var(--color-warm);
   border-left: 2px solid var(--color-warm);
-  top: -12px;
-  left: -12px;
+  /* top: -12px;
+  left: -12px; */
+  top: -2px;
+  left: -2px;
   border-radius: 25px 0 0 0;
 }
 
@@ -239,6 +253,7 @@
     flex-direction: column;
     gap: 55px;
     padding: 55px 0 50px;
+    /* overflow: visible; */
   }
   .frameNumber {
     right: 0;
@@ -247,10 +262,15 @@
 
   .visual {
     width: 100%;
+    justify-content: center;
   }
 
   .portraitFrame {
     width: min(75%, 320px);
+  }
+  .frameDecoration {
+    top: -10px;
+    left: -10px;
   }
 
   .content {
@@ -282,10 +302,6 @@
 }
 
 @media (max-width: 420px) {
-  .name {
-    font-size: 32px;
-  }
-
   .description {
     font-size: 14px;
   }
@@ -298,6 +314,10 @@
   .secondaryButton {
     padding: 0 19px;
     font-size: 13px;
+  }
+  .frameDecoration {
+    top: -10px;
+    left: -10px;
   }
 }
 

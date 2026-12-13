@@ -1,0 +1,660 @@
+.skills {
+  position: relative;
+  width: 100%;
+  padding: 90px 0 100px;
+  overflow: hidden;
+  direction: rtl;
+  color: #f7edf1;
+  scroll-margin-top: 105px;
+  background:
+    radial-gradient(
+      ellipse at 8% 35%,
+      rgba(166, 83, 112, 0.13),
+      transparent 38%
+    ),
+    radial-gradient(
+      ellipse at 95% 85%,
+      rgba(198, 154, 114, 0.07),
+      transparent 35%
+    );
+  border-bottom: 1px solid rgba(213, 138, 155, 0.1);
+}
+
+/* .container {
+  width: min(1120px, calc(100% - 48px));
+  margin: 0 auto;
+} */
+.container {
+  width: min(1120px, calc(100% - var(--page-gutter) * 2));
+  margin: 0 auto;
+}
+
+/* Section introduction */
+
+.sectionIntro {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  align-items: end;
+  gap: 30px;
+  margin-bottom: 45px;
+}
+
+.eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  align-self: start;
+  color: #c99aaa;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+.sectionNumber {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border: 1px solid rgba(201, 154, 170, 0.4);
+  border-radius: 50%;
+  color: #e7b6c6;
+  font-size: 11px;
+  letter-spacing: 0;
+  background: rgba(166, 83, 112, 0.12);
+}
+
+.introContent {
+  max-width: 650px;
+}
+
+/* .introContent h2 {
+  margin: 0 0 12px;
+  color: #f0dce3;
+  font-size: clamp(27px, 4vw, 42px);
+  font-weight: 600;
+  line-height: 1.6;
+} */
+.introContent h2 {
+  margin: 0 0 12px;
+  color: #f0dce3;
+  font-size: clamp(20px, 4vw, 42px);
+  font-weight: 600;
+  line-height: 1.6;
+  white-space: nowrap;
+}
+
+.introContent h2 span {
+  color: #d99caf;
+}
+
+.introContent p {
+  max-width: 530px;
+  margin: 0;
+  color: #bdaeb5;
+  font-size: 13px;
+  line-height: 2.2;
+}
+
+/* Asymmetric layout */
+
+.skillLayout {
+  display: grid;
+  grid-template-columns: 0.95fr 1.35fr;
+  grid-template-areas:
+    "featured technologies"
+    "responsive tools"
+    "note note";
+  gap: 22px;
+}
+
+/* Featured JavaScript */
+
+.featuredSkill {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 340px;
+  padding: 25px 27px;
+  overflow: hidden;
+  isolation: isolate;
+  border: 1px solid rgba(213, 138, 155, 0.3);
+  border-radius: 24px;
+  background:
+    radial-gradient(
+      circle at 75% 45%,
+      rgba(213, 138, 155, 0.25),
+      transparent 48%
+    ),
+    linear-gradient(145deg, rgba(113, 63, 80, 0.7), rgba(48, 35, 43, 0.96));
+  box-shadow:
+    0 16px 38px rgba(0, 0, 0, 0.2),
+    inset 0 1px 0 rgba(255, 255, 255, 0.06);
+}
+
+.featuredSkill::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  width: 230px;
+  height: 230px;
+  top: 50%;
+  left: -70px;
+  border: 1px solid rgba(232, 179, 196, 0.16);
+  border-radius: 50%;
+  transform: translateY(-50%);
+  box-shadow:
+    0 0 0 25px rgba(232, 179, 196, 0.025),
+    0 0 0 50px rgba(232, 179, 196, 0.02);
+}
+
+.featuredTop,
+.featuredBottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.skillCategory {
+  color: #d9a8b8;
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 1.7px;
+}
+
+/* .featuredIcon {
+  width: 21px;
+  height: 21px;
+  color: #f7df1e;
+  stroke-width: 1.5;
+} */
+.featuredIcon {
+  color: #f7df1e;
+  font-family: var(--font-english);
+  font-size: 19px;
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+.javascriptMark {
+  align-self: center;
+  color: rgba(240, 220, 227, 0.93);
+  font-family: var(--font-english);
+  font-size: clamp(100px, 15vw, 155px);
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -12px;
+  text-shadow: 0 12px 35px rgba(0, 0, 0, 0.25);
+  transition:
+    transform 0.4s ease,
+    color 0.4s ease;
+}
+
+.featuredSkill:hover .javascriptMark {
+  color: #fff0f5;
+  transform: scale(1.06) rotate(-4deg);
+}
+
+.featuredBottom {
+  align-items: end;
+}
+
+.featuredBottom h3 {
+  margin: 0 0 7px;
+  color: #f5e5eb;
+  font-size: 20px;
+  font-weight: 600;
+  direction: ltr;
+  text-align: right;
+}
+
+.featuredBottom p {
+  max-width: 240px;
+  margin: 0;
+  color: #c7b1ba;
+  font-size: 11px;
+  line-height: 1.9;
+}
+
+.featuredIndex {
+  flex-shrink: 0;
+  color: rgba(232, 179, 196, 0.7);
+  font-family: var(--font-english);
+  font-size: 10px;
+}
+
+/* Technologies */
+
+.technologyArea {
+  grid-area: technologies;
+  min-width: 0;
+}
+
+.areaHeading {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 18px;
+  color: #d9a8b8;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+}
+
+.areaLine {
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(to left, rgba(217, 156, 175, 0.45), transparent);
+}
+
+.technologyGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  gap: 14px;
+  height: calc(100% - 32px);
+  min-height: 288px;
+}
+
+.technology {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-width: 0;
+  min-height: 135px;
+  padding: 17px 19px;
+  overflow: hidden;
+  border: 1px solid rgba(213, 138, 155, 0.2);
+  border-radius: 17px;
+  background: linear-gradient(
+    135deg,
+    rgba(73, 49, 63, 0.72),
+    rgba(48, 35, 43, 0.82)
+  );
+  transition:
+    transform 0.3s ease,
+    border-color 0.3s ease,
+    background 0.3s ease;
+}
+
+.technology:hover {
+  transform: translateY(-5px);
+  border-color: rgba(232, 179, 196, 0.5);
+  background: linear-gradient(
+    135deg,
+    rgba(113, 63, 80, 0.68),
+    rgba(48, 35, 43, 0.9)
+  );
+}
+
+.technologyIndex {
+  color: rgba(217, 156, 175, 0.65);
+  font-family: var(--font-english);
+  font-size: 10px;
+}
+
+.technologyContent h3 {
+  margin: 0 0 5px;
+  color: #f0dce3;
+  font-family: var(--font-english);
+  font-size: 22px;
+  font-weight: 600;
+  text-align: left;
+}
+
+.technologyContent p {
+  margin: 0;
+  color: #ad9da5;
+  font-size: 10px;
+  line-height: 1.8;
+}
+
+.technologyIcon {
+  position: absolute;
+  top: 17px;
+  left: 17px;
+  width: 25px;
+  height: 25px;
+  transition:
+    transform 0.3s ease,
+    filter 0.3s ease;
+}
+
+/* Official technology colors */
+
+.react .technologyIcon {
+  color: #61dafb;
+}
+
+.next .technologyIcon {
+  color: #ffffff;
+}
+
+.html .technologyIcon {
+  color: #e76f00;
+}
+
+.css .technologyIcon {
+  color: #2965f1;
+}
+
+/* Logo hover effect */
+
+.technology:hover .technologyIcon {
+  transform: scale(1.15);
+  filter: brightness(1.2);
+}
+
+.react {
+  background:
+    radial-gradient(
+      circle at 85% 15%,
+      rgba(213, 138, 155, 0.16),
+      transparent 55%
+    ),
+    linear-gradient(135deg, rgba(91, 48, 66, 0.8), rgba(48, 35, 43, 0.9));
+}
+
+.next {
+  background:
+    radial-gradient(
+      circle at 85% 15%,
+      rgba(198, 154, 114, 0.12),
+      transparent 55%
+    ),
+    linear-gradient(135deg, rgba(73, 49, 63, 0.85), rgba(48, 35, 43, 0.9));
+}
+
+/* Responsive design */
+
+.responsiveSkill {
+  grid-area: responsive;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  min-width: 0;
+  padding: 23px;
+  border: 1px solid rgba(198, 154, 114, 0.25);
+  border-radius: 20px;
+  background:
+    radial-gradient(
+      circle at 10% 50%,
+      rgba(198, 154, 114, 0.13),
+      transparent 60%
+    ),
+    rgba(48, 35, 43, 0.75);
+}
+
+.responsiveIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 54px;
+  height: 54px;
+  border: 1px solid rgba(198, 154, 114, 0.35);
+  border-radius: 16px;
+  background: rgba(198, 154, 114, 0.1);
+  color: #d8b18f;
+  font-size: 24px;
+}
+
+.responsiveSkill .skillCategory {
+  color: #c9a98e;
+}
+
+.responsiveSkill h3 {
+  margin: 7px 0;
+  color: #f0dce3;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.responsiveSkill p {
+  margin: 0;
+  color: #ad9da5;
+  font-size: 11px;
+  line-height: 1.9;
+}
+
+/* Tools */
+
+.toolsArea {
+  grid-area: tools;
+  min-width: 0;
+  padding: 0 5px;
+}
+
+.toolsList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.toolItem {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-height: 43px;
+  padding: 9px 16px;
+  border: 1px solid rgba(213, 138, 155, 0.22);
+  border-radius: 30px;
+  background: rgba(73, 49, 63, 0.48);
+  color: #e8d5dd;
+  font-family: var(--font-english);
+  font-size: 11px;
+  transition:
+    transform 0.3s ease,
+    border-color 0.3s ease,
+    background 0.3s ease;
+}
+
+.toolItem:hover {
+  transform: translateY(-3px);
+  border-color: rgba(232, 179, 196, 0.55);
+  background: rgba(113, 63, 80, 0.55);
+}
+
+.toolIcon {
+  width: 16px;
+  height: 16px;
+  color: #d99caf;
+  stroke-width: 1.6;
+}
+
+.toolItem:last-child {
+  font-family: var(--font-persian);
+}
+
+/* Closing note */
+
+.closingNote {
+  grid-area: note;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 11px;
+  padding-top: 15px;
+  color: #bdaeb5;
+  font-size: 11px;
+}
+
+.closingNote svg {
+  color: #d99caf;
+  font-size: 17px;
+}
+
+/* English */
+
+.english {
+  direction: ltr;
+  text-align: left;
+}
+
+.english .eyebrow {
+  direction: ltr;
+}
+
+.english .introContent h2 {
+  text-align: left;
+}
+
+.english .areaLine {
+  background: linear-gradient(to right, rgba(217, 156, 175, 0.45), transparent);
+}
+
+.english .featuredBottom h3 {
+  text-align: left;
+}
+
+.english .technologyContent h3 {
+  text-align: left;
+}
+.english .technologyIndex {
+  align-self: flex-end;
+}
+
+.english .toolsList {
+  direction: ltr;
+}
+
+/* Tablet */
+
+@media (max-width: 900px) {
+  .sectionIntro {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .skillLayout {
+    grid-template-columns: 1fr 1.2fr;
+    grid-template-areas:
+      "featured technologies"
+      "responsive responsive"
+      "tools tools"
+      "note note";
+  }
+
+  .featuredSkill {
+    min-height: 320px;
+  }
+
+  .technologyGrid {
+    min-height: 270px;
+  }
+
+  .toolsArea {
+    padding: 0;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+  .skills {
+    padding: 65px 0 75px;
+  }
+
+  /* .container {
+    width: calc(100% - 36px);
+  } */
+
+  .sectionIntro {
+    gap: 18px;
+    margin-bottom: 30px;
+  }
+
+  /* .introContent h2 {
+    font-size: 28px;
+  } */
+
+  .introContent p {
+    font-size: 12px;
+  }
+
+  .skillLayout {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "featured"
+      "technologies"
+      "responsive"
+      "tools"
+      "note";
+    gap: 24px;
+  }
+
+  .featuredSkill {
+    min-height: 285px;
+    padding: 22px;
+  }
+
+  .javascriptMark {
+    font-size: 115px;
+  }
+
+  .technologyGrid {
+    min-height: auto;
+    gap: 10px;
+  }
+
+  .technology {
+    min-height: 125px;
+    padding: 14px;
+  }
+
+  .technologyContent h3 {
+    font-size: 19px;
+  }
+
+  .responsiveSkill {
+    padding: 19px;
+  }
+
+  .toolsArea {
+    padding-top: 3px;
+  }
+
+  .toolsList {
+    gap: 9px;
+  }
+
+  .toolItem {
+    min-height: 40px;
+    padding: 8px 13px;
+  }
+
+  .closingNote {
+    padding-top: 5px;
+  }
+}
+
+@media (max-width: 380px) {
+  .technologyGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .technology {
+    min-height: 110px;
+  }
+
+  .featuredBottom p {
+    max-width: 190px;
+  }
+
+  .featuredIndex {
+    font-size: 9px;
+  }
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+  .javascriptMark,
+  .technology,
+  .toolItem {
+    transition: none;
+  }
+}

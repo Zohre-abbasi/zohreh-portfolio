@@ -187,7 +187,8 @@
 @media (max-width: 768px) {
   .header {
     top: 10px;
-    width: calc(100% - 32px);
+    /* width: calc(100% - 32px); */
+    width: calc(100% - var(--page-gutter) * 2);
     margin-top: 10px;
   }
 
@@ -267,7 +268,8 @@
 
 @media (max-width: 480px) {
   .header {
-    width: calc(100% - 24px);
+    /* width: calc(100% - 24px); */
+    width: calc(100% - var(--page-gutter) * 2);
   }
 
   .container {

@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import Header from "./components/Header/Header";
 import Hero from "./components/Hero/Hero";
 import About from "./components/About/About";
+import Skills from "./components/Skills/Skills";
 
 function App() {
   const [language, setLanguage] = useState("fa");
@@ -16,9 +17,11 @@ function App() {
     <>
       <Header language={language} setLanguage={setLanguage} />
 
-      <main className="page-container">
+      {/* <main className="page-container"> */}
+      <main>
         <Hero language={language} />
         <About language={language} />
+        <Skills language={language} />
       </main>
     </>
   );
