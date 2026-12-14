@@ -550,7 +550,7 @@
 
   .description {
     font-size: 13px;
-    text-align:center;
+    text-align: center;
   }
 
   .principles {
@@ -719,21 +719,43 @@
     font-size: 16px;
   }
 
+  /* .introduction {
+    padding: 8px;
+    text-align: center;
+  } */
   .introduction {
-    padding: 12px;
+    width: 100%;
+    max-width: 100%;
+    padding: 9px;
     text-align: center;
   }
 
-  .lead {
-    font-size: 12px;
+  /* .lead {
+    font-size: 10px;
     font-weight: 400;
+    line-height: 1.8;
+    text-align: center;
+  } */
+  .lead {
+    width: 100%;
+    /* margin: 0 0 10px; */
+    font-size: 10px;
+    font-weight: 400;
+    line-height: 1.8;
+    text-align: center;
+  }
+
+  /* .description {
+    font-size: 9px;
     line-height: 1.9;
     text-align: center;
-  }
-
+  } */
   .description {
-    font-size: 11px;
-    line-height: 2;
+    width: 100%;
+    margin: 0;
+    font-size: 9px;
+    font-weight: 400;
+    line-height: 1.9;
     text-align: center;
   }
   .principleGrid {
