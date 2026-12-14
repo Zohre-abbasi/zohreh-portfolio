@@ -4,10 +4,138 @@
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>zohreh-portfolio</title>
+    <meta name="theme-color" content="#211a20" />
+    <title>Zohreh Abasi | Front-End Developer</title>
+
+    <style>
+      #page-loader {
+        position: fixed;
+        inset: 0;
+        z-index: 9999;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background:
+          radial-gradient(
+            ellipse 500px 400px at 50% 45%,
+            rgba(113, 63, 80, 0.28),
+            transparent 75%
+          ),
+          #211a20;
+        opacity: 1;
+        visibility: visible;
+        transition:
+          opacity 0.5s ease,
+          visibility 0.5s ease;
+      }
+
+      #page-loader.is-hidden {
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+      }
+
+      .loader-content {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 18px;
+      }
+
+      .loader-name {
+        color: transparent;
+        background: linear-gradient(
+          100deg,
+          #d58ba3,
+          #f0c4d2 45%,
+          #d6a987 75%,
+          #d58ba3
+        );
+        background-size: 200% auto;
+        background-clip: text;
+        -webkit-background-clip: text;
+        font-family: Georgia, serif;
+        font-size: clamp(28px, 5vw, 42px);
+        font-weight: 800;
+        letter-spacing: 5px;
+        animation: loaderShimmer 2.5s ease-in-out infinite;
+      }
+
+      .loader-line {
+        position: relative;
+        width: 110px;
+        height: 2px;
+        overflow: hidden;
+        border-radius: 10px;
+        background: rgba(213, 138, 155, 0.15);
+      }
+
+      .loader-line::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        width: 45%;
+        border-radius: inherit;
+        background: linear-gradient(
+          90deg,
+          transparent,
+          #e7b6c6,
+          #c69a72,
+          transparent
+        );
+        animation: loaderProgress 1.4s ease-in-out infinite;
+      }
+
+      .loader-caption {
+        color: #a995a0;
+        font-family: Arial, sans-serif;
+        font-size: 9px;
+        letter-spacing: 3px;
+      }
+
+      @keyframes loaderShimmer {
+        0%,
+        100% {
+          background-position: 0% center;
+        }
+        50% {
+          background-position: 100% center;
+        }
+      }
+
+      @keyframes loaderProgress {
+        from {
+          transform: translateX(-120%);
+        }
+        to {
+          transform: translateX(250%);
+        }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        #page-loader {
+          transition: none;
+        }
+
+        .loader-name,
+        .loader-line::after {
+          animation: none;
+        }
+      }
+    </style>
   </head>
+
   <body>
+    <div id="page-loader" role="status" aria-label="Loading">
+      <div class="loader-content">
+        <div class="loader-name">ZOHREH</div>
+        <div class="loader-line"></div>
+        <div class="loader-caption">FRONT-END DEVELOPER</div>
+      </div>
+    </div>
+
     <div id="root"></div>
+
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>

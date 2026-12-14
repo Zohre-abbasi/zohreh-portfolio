@@ -2,28 +2,9 @@
   position: relative;
   isolation: isolate;
   width: 100%;
-  padding: 65px var(--page-gutter) 90px;
+  padding: 65px var(--page-gutter) 80px;
   overflow: hidden;
-  scroll-margin-top: 105px;
-  background:
-    radial-gradient(
-      ellipse 480px 360px at 12% 18%,
-      rgba(166, 83, 112, 0.24),
-      transparent 72%
-    ),
-    radial-gradient(
-      ellipse 420px 340px at 88% 78%,
-      rgba(198, 154, 114, 0.16),
-      transparent 72%
-    ),
-    radial-gradient(
-      ellipse 300px 240px at 52% 50%,
-      rgba(213, 138, 155, 0.07),
-      transparent 75%
-    ),
-    linear-gradient(135deg, #211a20 0%, #30232b 52%, #241b23 100%);
-  border-top: 1px solid rgba(213, 138, 155, 0.13);
-  border-bottom: 1px solid rgba(213, 138, 155, 0.1);
+  scroll-margin-top: 70px;
 }
 
 .certificates::before,
@@ -98,8 +79,7 @@
 
 .sectionDescription {
   max-width: 580px;
-  margin: 0;
-  margin-top:20px;
+  margin: 20px 0 0;
   color: #c1aeb7;
   font-size: 0.95rem;
   line-height: 2;
@@ -168,8 +148,26 @@
     rgba(33, 26, 32, 0.8)
   );
   box-shadow: 0 18px 40px rgba(0, 0, 0, 0.2);
+  animation: certificateGlow 3s ease-in-out infinite;
 }
+@keyframes certificateGlow {
+  0%,
+  100% {
+    box-shadow:
+      0 18px 40px rgba(0, 0, 0, 0.25),
+      0 0 12px rgba(213, 138, 155, 0.18),
+      0 0 25px rgba(166, 83, 112, 0.12);
+    border-color: rgba(213, 138, 155, 0.25);
+  }
 
+  50% {
+    box-shadow:
+      0 18px 40px rgba(0, 0, 0, 0.25),
+      0 0 22px rgba(213, 138, 155, 0.55),
+      0 0 45px rgba(166, 83, 112, 0.3);
+    border-color: rgba(231, 182, 198, 0.7);
+  }
+}
 .certificateVisual::before {
   content: "";
   position: absolute;
@@ -446,10 +444,6 @@
     margin-bottom: 32px;
   }
 
-  .sectionTitle {
-    margin-top: 18px;
-  }
-
   .sectionDescription {
     font-size: 0.86rem;
   }
@@ -473,11 +467,6 @@
 
   .imageButton img {
     max-height: 350px;
-  }
-
-  .visualDecoration {
-    bottom: -15px;
-    font-size: 4rem;
   }
 
   .slideInfo h3 {
@@ -512,5 +501,9 @@
   .dot {
     animation: none;
     transition: none;
+  }
+
+  .certificateVisual {
+    animation: none;
   }
 }

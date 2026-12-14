@@ -15,12 +15,21 @@ function App() {
     document.documentElement.dir = language === "fa" ? "rtl" : "ltr";
     document.documentElement.classList.toggle("english", language === "en");
   }, [language]);
+  useEffect(() => {
+    const loader = document.getElementById("page-loader");
+
+    if (!loader) return;
+
+    loader.classList.add("is-hidden");
+
+    window.setTimeout(() => {
+      loader.remove();
+    }, 500);
+  }, []);
 
   return (
     <>
       <Header language={language} setLanguage={setLanguage} />
-
-      {/* <main className="page-container"> */}
       <main>
         <Hero language={language} />
         <About language={language} />

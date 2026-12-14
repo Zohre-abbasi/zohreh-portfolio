@@ -1,9 +1,9 @@
 .about {
   width: 100%;
-  padding: 45px 0 85px;
+  padding: 45px 0 65px;
   direction: rtl;
   color: #f7edf1;
-  scroll-margin-top: 105px;
+  scroll-margin-top: 70px;
   background:
     radial-gradient(
       ellipse at 85% 12%,
@@ -140,7 +140,7 @@
 }
 
 .principles {
-  margin-bottom: 60px;
+  margin-bottom: 40px;
 }
 
 .principleGrid {
@@ -416,7 +416,7 @@
   width: fit-content;
   max-width: 100%;
   padding: 11px 20px;
-  margin: 32px auto 0;
+  margin: 42px auto 0;
   overflow: hidden;
   border: 1px solid rgba(217, 156, 175, 0.36);
   border-radius: 30px;
@@ -497,11 +497,10 @@
 .english .timeline {
   direction: ltr;
 }
+.english .timelineFlow.horizontalPath {
+  animation-direction: reverse;
+}
 @media (max-width: 1000px) {
-  /* .container {
-    width: min(calc(100% - 40px), 850px);
-  } */
-
   .introduction {
     max-width: 100%;
   }
@@ -521,12 +520,8 @@
 
 @media (max-width: 768px) {
   .about {
-    padding: 45px 0 65px;
+    padding: 45px 0 45px;
   }
-
-  /* .container {
-    width: calc(100% - 36px);
-  } */
 
   .heading {
     margin-bottom: 25px;
@@ -613,12 +608,6 @@
   .verticalPath {
     display: block;
   }
-  /* .journey {
-    width: 100%;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-  } */
 
   .journeyStep {
     flex-direction: row;
@@ -688,15 +677,35 @@
     text-align: center;
   }
 }
+@media (min-width: 550px) and (max-width: 768px) {
+  .journey {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) max-content;
+    align-items: center;
+    column-gap: 12px;
+    direction: rtl;
+  }
+
+  .journey > .subHeading {
+    grid-column: 1 / -1;
+  }
+
+  .timeline {
+    width: 100%;
+    margin: 0;
+  }
+
+  .toolsNote {
+    margin: 0;
+    justify-self: center;
+    white-space: nowrap;
+  }
+}
 
 @media (max-width: 480px) {
   .about {
-    padding: 45px 0 55px;
+    padding: 45px 0 45px;
   }
-
-  /* .container {
-    width: calc(100% - 32px);
-  } */
 
   .eyebrow {
     font-size: 10px;
@@ -722,7 +731,6 @@
 
   .principleGrid {
     grid-template-columns: 1fr;
-    /* width: min(100%, 390px); */
     width: 100%;
     gap: 11px;
   }
@@ -759,5 +767,29 @@
   .stepMarker,
   .stepMarker span {
     transition: none;
+  }
+}
+@media (min-width: 550px) and (max-width: 768px) {
+  .journey {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) max-content;
+    align-items: center;
+    column-gap: 12px;
+    direction: rtl;
+  }
+
+  .journey > .subHeading {
+    grid-column: 1 / -1;
+  }
+
+  .timeline {
+    width: 100%;
+    margin: 0;
+  }
+
+  .toolsNote {
+    margin: 0;
+    justify-self: center;
+    white-space: nowrap;
   }
 }

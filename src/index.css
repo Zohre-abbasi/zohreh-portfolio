@@ -46,9 +46,6 @@
   --font-persian: "Estedad", sans-serif;
   --font-english: "Inter", sans-serif;
 
-  /* Layout */
-  --container-width: 1200px;
-
   /* Shadows */
   --shadow-sm: 0 4px 16px rgba(0, 0, 0, 0.2);
   --shadow-md: 0 10px 30px rgba(0, 0, 0, 0.3);
@@ -61,7 +58,6 @@
   --radius-sm: 8px;
   --radius-md: 14px;
   --radius-lg: 22px;
-
   --container-width: 1200px;
   --page-gutter: 24px;
 }
@@ -108,6 +104,29 @@ img {
 
 #root {
   min-height: 100vh;
+}
+/* Custom Scrollbar */
+html {
+  scrollbar-width: thin;
+  scrollbar-color: #a65370 #211a20;
+}
+
+html::-webkit-scrollbar {
+  width: 10px;
+}
+
+html::-webkit-scrollbar-track {
+  background: #211a20;
+}
+
+html::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #d58a9b, #a65370, #713f50);
+  border: 2px solid #211a20;
+  border-radius: 10px;
+}
+
+html::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #e7b6c6, #c16f8a, #a65370);
 }
 @media (max-width: 768px) {
   :root {

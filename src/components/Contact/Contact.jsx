@@ -132,7 +132,6 @@ function Contact({ language }) {
             </div>
           </div>
         </div>
-        <div className={styles.bottomDivider} />
         <div className={styles.backgroundText} aria-hidden="true">
           CONTACT
         </div>

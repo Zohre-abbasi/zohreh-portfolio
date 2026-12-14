@@ -4,6 +4,7 @@ import styles from "./Header.module.css";
 
 function Header({ language, setLanguage }) {
   const isEnglish = language === "en";
+
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [activeSection, setActiveSection] = useState("home");
 
@@ -20,29 +21,31 @@ function Header({ language, setLanguage }) {
       .map((item) => document.getElementById(item.id))
       .filter(Boolean);
 
-    if (!sections.length) return;
+    const updateActiveSection = () => {
+      const marker = window.innerHeight * 0.35;
+      let currentSection = sections[0];
 
-    const observer = new IntersectionObserver(
-      (entries) => {
-        const visibleSections = entries
-          .filter((entry) => entry.isIntersecting)
-          .sort((a, b) => b.intersectionRatio - a.intersectionRatio);
-
-        if (visibleSections.length > 0) {
-          setActiveSection(visibleSections[0].target.id);
+      sections.forEach((section) => {
+        if (section.getBoundingClientRect().top <= marker) {
+          currentSection = section;
         }
-      },
-      {
-        root: null,
-        rootMargin: "-25% 0px -55% 0px",
-        threshold: [0, 0.1, 0.25, 0.5, 0.75],
-      },
-    );
+      });
 
-    sections.forEach((section) => observer.observe(section));
+      if (currentSection) {
+        setActiveSection(currentSection.id);
+      }
+    };
 
-    return () => observer.disconnect();
-  }, [language]);
+    window.addEventListener("scroll", updateActiveSection, {
+      passive: true,
+    });
+
+    updateActiveSection();
+
+    return () => {
+      window.removeEventListener("scroll", updateActiveSection);
+    };
+  }, []);
 
   const handleNavigation = (id, event) => {
     setActiveSection(id);
@@ -50,6 +53,7 @@ function Header({ language, setLanguage }) {
 
     if (id === "home") {
       event.preventDefault();
+
       window.scrollTo({
         top: 0,
         behavior: "smooth",
@@ -84,7 +88,7 @@ function Header({ language, setLanguage }) {
               className={`${styles.navLink} ${
                 activeSection === item.id ? styles.active : ""
               }`}
-              aria-current={activeSection === item.id ? "page" : undefined}
+              aria-current={activeSection === item.id ? "location" : undefined}
               onClick={(event) => handleNavigation(item.id, event)}
             >
               {item.label}

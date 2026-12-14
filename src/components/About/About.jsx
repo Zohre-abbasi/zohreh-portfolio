@@ -56,11 +56,8 @@ function About({ language }) {
     },
   ];
 
-  // Vertical curved path for mobile and tablet
   const timelinePath =
     "M220 55 C220 80 40 80 220 110 S400 140 220 165 S40 195 220 220 S400 250 220 275 S40 305 220 330 S220 355 220 385";
-
-  // Horizontal curved path for desktop
   const horizontalTimelinePath =
     "M0 220 C36 220 36 40 73 220 S110 400 146.7 220 S183 40 220 220 S257 400 293.3 220 S330 40 366.7 220 S404 400 440 220";
 
@@ -128,7 +125,6 @@ function About({ language }) {
           <div className={styles.timeline}>
             <div className={styles.timelineTrack} aria-hidden="true">
               <svg viewBox="0 0 440 440" preserveAspectRatio="none">
-                {/* Desktop: horizontal curved paths */}
                 <path
                   d={horizontalTimelinePath}
                   className={`${styles.timelinePath} ${styles.horizontalPath}`}
@@ -137,8 +133,6 @@ function About({ language }) {
                   d={horizontalTimelinePath}
                   className={`${styles.timelineFlow} ${styles.horizontalPath}`}
                 />
-
-                {/* Mobile and tablet: vertical curved paths */}
                 <path
                   d={timelinePath}
                   className={`${styles.timelinePath} ${styles.verticalPath}`}

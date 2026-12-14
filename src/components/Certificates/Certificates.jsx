@@ -11,6 +11,7 @@ const certificates = [
     title: "Front-End Developer",
     subtitle: "Botostart Bootcamp",
     date: "Completed November 2026",
+    persianDate: "تکمیل دوره: نوامبر ۲۰۲۶",
     description:
       "Completed a front-end development bootcamp covering HTML, CSS, JavaScript, Git, React, and Next.js, with a focus on building responsive user interfaces.",
     persianDescription:
@@ -24,6 +25,7 @@ const certificates = [
     title: "English Intermediate",
     subtitle: "Intermediate Level",
     date: "June 2019",
+    persianDate: "ژوئن ۲۰۱۹",
     description:
       "Completed the English Intermediate level with a final score of 100 out of 100.",
     persianDescription:
@@ -62,11 +64,19 @@ function Certificates({ language }) {
       }
 
       if (event.key === "ArrowRight") {
-        isEnglish ? goToNext() : goToPrevious();
+        setActiveIndex(
+          (current) =>
+            (current + (isEnglish ? 1 : -1) + certificates.length) %
+            certificates.length,
+        );
       }
 
       if (event.key === "ArrowLeft") {
-        isEnglish ? goToPrevious() : goToNext();
+        setActiveIndex(
+          (current) =>
+            (current + (isEnglish ? -1 : 1) + certificates.length) %
+            certificates.length,
+        );
       }
     };
 
@@ -75,7 +85,7 @@ function Certificates({ language }) {
     return () => {
       document.removeEventListener("keydown", handleKeyDown);
     };
-  }, [activeIndex, isEnglish, selectedCertificate]);
+  }, [isEnglish, selectedCertificate]);
 
   return (
     <>
@@ -161,9 +171,7 @@ function Certificates({ language }) {
                   <span>
                     {isEnglish
                       ? activeCertificate.date
-                      : activeIndex === 0
-                        ? "تکمیل دوره: نوامبر ۲۰۲۶"
-                        : "ژوئن ۲۰۱۹"}
+                      : activeCertificate.persianDate}
                   </span>
                 </div>
 

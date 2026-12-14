@@ -7,7 +7,7 @@ import {
 } from "react-icons/fi";
 
 import { FaReact, FaHtml5, FaCss3Alt } from "react-icons/fa";
-import { SiNextdotjs, SiJavascript, SiFigma } from "react-icons/si";
+import { SiNextdotjs,SiFigma } from "react-icons/si";
 
 import styles from "./Skills.module.css";
 
@@ -100,7 +100,6 @@ function Skills({ language }) {
                 {isEnglish ? "CORE TECHNOLOGY" : "تکنولوژی محوری"}
               </span>
 
-              {/* <SiJavascript className={styles.featuredIcon} /> */}
               <span className={styles.featuredIcon}>JS</span>
             </div>
 

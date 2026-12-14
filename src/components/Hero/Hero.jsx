@@ -1,4 +1,5 @@
 import profileImage from "../../assets/images/profile.webp";
+import { FiCode } from "react-icons/fi";
 import styles from "./Hero.module.css";
 
 function Hero({ language }) {
@@ -21,27 +22,26 @@ function Hero({ language }) {
 
         <div className={styles.glow} />
       </div>
-
-      {/* Introduction */}
       <div className={styles.content}>
         <span className={styles.eyebrow}>
-          {isEnglish ? "WELCOME TO MY PERSONAL SPACE" : "به دنیای من خوش آمدید"}
+          <FiCode aria-hidden="true" />
+          {isEnglish
+            ? "WELCOME TO MY WORLD OF DESIGN & CODE!"
+            : "به دنیای طراحی و کدنویسی من خوش آمدید!"}
         </span>
 
         <h1 className={styles.name}>
           {isEnglish ? (
             <>
-              I'm <span>Zohreh Abasi</span>
+              I'm <span>Zohreh Abasi</span>,
             </>
           ) : (
             <>
-              سلام، من <span>زهره عباسی</span> هستم
-            </>
+              سلام، من<span>زهره عباسی</span>هستم،</>
           )}
         </h1>
-
         <h2 className={styles.title}>
-          {isEnglish ? "Frontend Developer" : "توسعه‌دهنده فرانت‌اند"}
+          {isEnglish ? "Frontend Developer." : "توسعه‌دهنده فرانت‌اند."}
         </h2>
 
         <p className={styles.description}>

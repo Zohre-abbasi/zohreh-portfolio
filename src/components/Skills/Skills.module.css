@@ -1,11 +1,11 @@
 .skills {
   position: relative;
   width: 100%;
-  padding: 90px 0 100px;
+  padding: 70px 0 70px;
   overflow: hidden;
   direction: rtl;
   color: #f7edf1;
-  scroll-margin-top: 105px;
+  scroll-margin-top: 70px;
   background:
     radial-gradient(
       ellipse at 8% 35%,
@@ -20,16 +20,10 @@
   border-bottom: 1px solid rgba(213, 138, 155, 0.1);
 }
 
-/* .container {
-  width: min(1120px, calc(100% - 48px));
-  margin: 0 auto;
-} */
 .container {
   width: min(1120px, calc(100% - var(--page-gutter) * 2));
   margin: 0 auto;
 }
-
-/* Section introduction */
 
 .sectionIntro {
   display: grid;
@@ -68,13 +62,6 @@
   max-width: 650px;
 }
 
-/* .introContent h2 {
-  margin: 0 0 12px;
-  color: #f0dce3;
-  font-size: clamp(27px, 4vw, 42px);
-  font-weight: 600;
-  line-height: 1.6;
-} */
 .introContent h2 {
   margin: 0 0 12px;
   color: #f0dce3;
@@ -96,8 +83,6 @@
   line-height: 2.2;
 }
 
-/* Asymmetric layout */
-
 .skillLayout {
   display: grid;
   grid-template-columns: 0.95fr 1.35fr;
@@ -107,8 +92,6 @@
     "note note";
   gap: 22px;
 }
-
-/* Featured JavaScript */
 
 .featuredSkill {
   position: relative;
@@ -164,12 +147,6 @@
   letter-spacing: 1.7px;
 }
 
-/* .featuredIcon {
-  width: 21px;
-  height: 21px;
-  color: #f7df1e;
-  stroke-width: 1.5;
-} */
 .featuredIcon {
   color: #f7df1e;
   font-family: var(--font-english);
@@ -223,8 +200,6 @@
   font-family: var(--font-english);
   font-size: 10px;
 }
-
-/* Technologies */
 
 .technologyArea {
   grid-area: technologies;
@@ -322,8 +297,6 @@
     filter 0.3s ease;
 }
 
-/* Official technology colors */
-
 .react .technologyIcon {
   color: #61dafb;
 }
@@ -339,8 +312,6 @@
 .css .technologyIcon {
   color: #2965f1;
 }
-
-/* Logo hover effect */
 
 .technology:hover .technologyIcon {
   transform: scale(1.15);
@@ -366,8 +337,6 @@
     ),
     linear-gradient(135deg, rgba(73, 49, 63, 0.85), rgba(48, 35, 43, 0.9));
 }
-
-/* Responsive design */
 
 .responsiveSkill {
   grid-area: responsive;
@@ -419,8 +388,6 @@
   line-height: 1.9;
 }
 
-/* Tools */
-
 .toolsArea {
   grid-area: tools;
   min-width: 0;
@@ -469,8 +436,6 @@
   font-family: var(--font-persian);
 }
 
-/* Closing note */
-
 .closingNote {
   grid-area: note;
   display: flex;
@@ -486,8 +451,6 @@
   color: #d99caf;
   font-size: 17px;
 }
-
-/* English */
 
 .english {
   direction: ltr;
@@ -521,8 +484,6 @@
   direction: ltr;
 }
 
-/* Tablet */
-
 @media (max-width: 900px) {
   .sectionIntro {
     grid-template-columns: 1fr;
@@ -551,25 +512,15 @@
   }
 }
 
-/* Mobile */
-
 @media (max-width: 600px) {
   .skills {
-    padding: 65px 0 75px;
+    padding: 65px 0 70px;
   }
-
-  /* .container {
-    width: calc(100% - 36px);
-  } */
 
   .sectionIntro {
     gap: 18px;
     margin-bottom: 30px;
   }
-
-  /* .introContent h2 {
-    font-size: 28px;
-  } */
 
   .introContent p {
     font-size: 12px;
@@ -648,8 +599,6 @@
     font-size: 9px;
   }
 }
-
-/* Accessibility */
 
 @media (prefers-reduced-motion: reduce) {
   .javascriptMark,
