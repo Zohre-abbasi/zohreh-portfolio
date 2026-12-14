@@ -5,6 +5,7 @@ import About from "./components/About/About";
 import Skills from "./components/Skills/Skills";
 import Certificates from "./components/Certificates/Certificates";
 import Contact from "./components/Contact/Contact";
+import Footer from "./components/Footer/Footer";
 
 function App() {
   const [language, setLanguage] = useState("fa");
@@ -26,6 +27,7 @@ function App() {
         <Skills language={language} />
         <Certificates language={language} />
         <Contact language={language} />
+        <Footer language={language} />
       </main>
     </>
   );
