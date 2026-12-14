@@ -719,10 +719,6 @@
     font-size: 16px;
   }
 
-  /* .introduction {
-    padding: 8px;
-    text-align: center;
-  } */
   .introduction {
     width: 100%;
     max-width: 100%;
@@ -730,30 +726,18 @@
     text-align: center;
   }
 
-  /* .lead {
-    font-size: 10px;
-    font-weight: 400;
-    line-height: 1.8;
-    text-align: center;
-  } */
   .lead {
     width: 100%;
-    /* margin: 0 0 10px; */
-    font-size: 10px;
+    font-size: 11px;
     font-weight: 400;
     line-height: 1.8;
     text-align: center;
   }
 
-  /* .description {
-    font-size: 9px;
-    line-height: 1.9;
-    text-align: center;
-  } */
   .description {
     width: 100%;
     margin: 0;
-    font-size: 9px;
+    font-size: 10px;
     font-weight: 400;
     line-height: 1.9;
     text-align: center;

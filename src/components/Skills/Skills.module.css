@@ -76,6 +76,7 @@
 }
 
 .introContent p {
+  width: 100%;
   max-width: 530px;
   margin: 0;
   color: #bdaeb5;
@@ -522,8 +523,15 @@
     margin-bottom: 30px;
   }
 
+  .introContent h2 {
+    font-size: 19px;
+    line-height: 1.8;
+    white-space: normal;
+  }
+
   .introContent p {
     font-size: 12px;
+    line-height: 2;
   }
 
   .skillLayout {
@@ -597,6 +605,13 @@
 
   .featuredIndex {
     font-size: 9px;
+  }
+  .introContent h2 {
+    font-size: 16px;
+  }
+
+  .introContent p {
+    font-size: 11px;
   }
 }
 
