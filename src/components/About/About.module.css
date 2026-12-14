@@ -543,7 +543,10 @@
   }
 
   .lead {
-    font-size: 15px;
+    font-size: 14px;
+    line-height: 1.9;
+    text-align:center;
+    
   }
 
   .description {
@@ -718,17 +721,20 @@
 
   .introduction {
     padding: 18px;
+    text-align: center;
   }
 
   .lead {
-    font-size: 14px;
+    font-size: 13px;
+    line-height: 1.9;
+    text-align: center;
   }
 
   .description {
     font-size: 12px;
     line-height: 2.1;
+    text-align: center;
   }
-
   .principleGrid {
     grid-template-columns: 1fr;
     width: 100%;
