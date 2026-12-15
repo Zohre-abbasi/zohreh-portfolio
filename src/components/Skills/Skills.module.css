@@ -59,7 +59,9 @@
 }
 
 .introContent {
+  width: 100%;
   max-width: 650px;
+  min-width: 0;
 }
 
 .introContent h2 {
@@ -524,13 +526,13 @@
   }
 
   .introContent h2 {
-    font-size: 19px;
+    font-size: clamp(0.98rem, 3.3vw, 1.06rem);
     line-height: 1.8;
     white-space: normal;
   }
 
   .introContent p {
-    font-size: 12px;
+    font-size: clamp(0.72rem, 2.6vw, 0.78rem);
     line-height: 2;
   }
 
@@ -590,7 +592,7 @@
   }
 }
 
-@media (max-width: 380px) {
+@media (max-width: 410px) {
   .technologyGrid {
     grid-template-columns: 1fr;
   }
@@ -607,11 +609,11 @@
     font-size: 9px;
   }
   .introContent h2 {
-    font-size: 16px;
+    font-size: clamp(0.92rem, 3.8vw, 0.98rem);
   }
 
   .introContent p {
-    font-size: 11px;
+    font-size: clamp(0.68rem, 2.8vw, 0.72rem);
   }
 }
 

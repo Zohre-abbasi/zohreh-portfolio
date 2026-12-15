@@ -78,7 +78,7 @@
 }
 
 .sectionDescription {
-  max-width: 580px;
+  max-width: 650px;
   margin: 20px 0 0;
   color: #c1aeb7;
   font-size: 0.95rem;
@@ -437,7 +437,7 @@
 
 @media (max-width: 600px) {
   .certificates {
-    padding: 70px var(--page-gutter) 80px;
+    padding: 60px var(--page-gutter) 80px;
   }
 
   .heading {
@@ -445,7 +445,8 @@
   }
 
   .sectionDescription {
-    font-size: 0.86rem;
+    font-size: clamp(0.82rem, 1.8vw, 0.88rem);
+    line-height: 1.9;
   }
 
   .slider {
@@ -470,12 +471,16 @@
   }
 
   .slideInfo h3 {
-    font-size: 1.35rem;
+    font-size: clamp(1.1rem, 3vw, 1.3rem);
+  }
+
+  .subtitle {
+    font-size: clamp(0.8rem, 2vw, 0.86rem);
   }
 
   .description {
-    font-size: 0.86rem;
-    line-height: 2;
+    font-size: clamp(0.8rem, 1.8vw, 0.86rem);
+    line-height: 1.9;
   }
 
   .sliderControls {
@@ -489,6 +494,28 @@
 
   .lightbox {
     padding: 16px;
+  }
+}
+@media (max-width: 410px) {
+  .heading {
+    margin-bottom: 28px;
+  }
+
+  .sectionDescription {
+    font-size: clamp(0.73rem, 3vw, 0.8rem);
+    line-height: 1.9;
+  }
+  .slideInfo h3 {
+    font-size: clamp(1rem, 4vw, 1.10rem);
+  }
+
+  .subtitle {
+    font-size: clamp(0.7rem, 3vw, 0.76rem);
+  }
+
+  .description {
+    font-size: clamp(0.7rem, 3vw, 0.76rem);
+    line-height: 1.9;
   }
 }
 

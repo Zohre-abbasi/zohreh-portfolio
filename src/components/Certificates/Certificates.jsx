@@ -104,8 +104,8 @@ function Certificates({ language }) {
             </span>
             <p className={styles.sectionDescription}>
               {isEnglish
-                ? "A selection of certificates that represent my learning journey and the skills I have developed."
-                : "نگاهی به بخشی از مسیر یادگیری من و مهارت‌هایی که در این مسیر به دست آورده‌ام."}
+                ? "A collection of certificates highlighting my professional training and English language proficiency."
+                : "در این بخش، گواهینامه‌های مرتبط با آموزش‌های تخصصی و دانش زبان انگلیسی‌ام را مشاهده می‌کنید."}
             </p>
           </div>
 
