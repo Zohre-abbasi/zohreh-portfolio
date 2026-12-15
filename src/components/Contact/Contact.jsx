@@ -67,9 +67,7 @@ function Contact({ language }) {
         <div className={styles.mainContent}>
           <div className={styles.intro}>
             <span className={styles.eyebrow}>
-              {isEnglish
-                ? "HAVE A PROJECT IN MIND?"
-                : "پروژه‌ای توی ذهنت داری؟"}
+              {isEnglish ? "GOT AN IDEA IN MIND?" : "ایده‌ای توی ذهنت داری؟"}
             </span>
 
             <h2 className={styles.title}>
@@ -96,7 +94,7 @@ function Contact({ language }) {
             <div className={styles.signature}>
               <span className={styles.signatureLine} />
               {isEnglish
-                ? "LOOKING FORWARD TO HEARING FROM YOU"
+                ? "I LOOK FORWARD TO HEARING FROM YOU"
                 : "منتظر پیامتم."}
             </div>
           </div>

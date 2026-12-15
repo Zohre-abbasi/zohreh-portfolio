@@ -521,6 +521,7 @@
 @media (max-width: 768px) {
   .about {
     padding: 45px 0 45px;
+    scroll-margin-top: 60px;
   }
 
   .heading {

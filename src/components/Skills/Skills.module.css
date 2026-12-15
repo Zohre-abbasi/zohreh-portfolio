@@ -1,7 +1,7 @@
 .skills {
   position: relative;
   width: 100%;
-  padding: 70px 0 70px;
+  padding: 70px 0 40px;
   overflow: hidden;
   direction: rtl;
   color: #f7edf1;
@@ -488,6 +488,9 @@
 }
 
 @media (max-width: 900px) {
+  .skills{
+    scroll-margin-top:60px;
+  }
   .sectionIntro {
     grid-template-columns: 1fr;
     gap: 22px;
@@ -517,7 +520,8 @@
 
 @media (max-width: 600px) {
   .skills {
-    padding: 65px 0 70px;
+    padding: 65px 0 40px;
+    
   }
 
   .sectionIntro {

@@ -2,7 +2,7 @@
   position: relative;
   isolation: isolate;
   width: 100%;
-  padding: 65px var(--page-gutter) 80px;
+  padding: 65px var(--page-gutter) 50px;
   overflow: hidden;
   scroll-margin-top: 70px;
 }
@@ -410,6 +410,9 @@
 }
 
 @media (max-width: 850px) {
+  .certificates{
+    scroll-margin-top:60px;
+  }
   .slide {
     grid-template-columns: 1fr;
     gap: 35px;
@@ -437,7 +440,7 @@
 
 @media (max-width: 600px) {
   .certificates {
-    padding: 60px var(--page-gutter) 80px;
+    padding: 60px var(--page-gutter) 40px;
   }
 
   .heading {
